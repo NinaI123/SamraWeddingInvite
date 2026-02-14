@@ -1,0 +1,13 @@
+{
+  "name": "wedding-card",
+  "version": "1.0.0",
+  "description": "Wedding invitation website",
+  "main": "server.js",
+  "scripts": {
+    "build": "node generate-config.js",
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
